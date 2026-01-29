@@ -1,0 +1,1 @@
+/Users/smajumder/Desktop/rust_prac1/Rust_Practice/first/target/debug/first: /Users/smajumder/Desktop/rust_prac1/Rust_Practice/first/src/lib.rs /Users/smajumder/Desktop/rust_prac1/Rust_Practice/first/src/main.rs

@@ -1,0 +1,13 @@
+cargo is the package manager for rust
+cargo new project_name to create project_name
+cargo run to compile build and run project
+
+variables are immutable
+make variables mutable if need to change value
+
+const need typedefining mandatory i.e. i32 or f64 is requd
+
+you cant use variables uninitialized, need to initialize before using
+
+for using modules make one lib.rs file in src then add pub in front of the function 
+then in main use the use keywork and import and use
